@@ -43,7 +43,7 @@ These methods *will* change in the future, so check the wiki before updating the
 - otherwise returns "invalid"
 
 **process_system(system `(dict)`)** — Returns a dictionary with everything except dictionaries removed from `system`, then appends for every element's key in every dictionary the key of the dictionary.
-- "modifiers": {"straight": "S"}` turns to `"modifiers/straight": "S"`
+- `"modifiers": {"straight": "S"}` turns to `"modifiers/straight": "S"`
 
 **yoink_bools(system `(dict)`)** — Returns a list of all the bools in `system`
 
