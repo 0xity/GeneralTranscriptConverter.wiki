@@ -1,7 +1,10 @@
+#
+
 This wiki documents the functions available when using GTC as a module.
 
-## These methods *will* change in the future, so check the wiki before updating the script!
-
+***
+These methods *will* change in the future, so check the wiki before updating the script!
+***
 **load_charts()** — Loads all the json files in the notation_systems directory. Returns a list/array of all files as dictionaries.
 
 **dict_find_key_by_value(system `(dict)`, value `(str)`)** — Returns the *first* instance of `value` in a dictionary.
